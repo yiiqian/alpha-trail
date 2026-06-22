@@ -1,0 +1,8 @@
+# 运行产物 / 缓存,不纳入版本库
+reports/
+tushare_cache/
+__pycache__/
+*.pyc
+
+# 系统文件
+.DS_Store
